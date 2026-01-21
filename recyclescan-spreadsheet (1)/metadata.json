@@ -1,0 +1,7 @@
+{
+  "name": "RecycleScan Spreadsheet",
+  "description": "A dynamic spreadsheet application that automatically extracts and categorizes data from recycling receipts using AI vision.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
